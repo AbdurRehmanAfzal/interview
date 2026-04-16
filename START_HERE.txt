@@ -1,0 +1,280 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║        INTERVIEW PREPARATION SYSTEM - PwC SENIOR PYTHON/GENAI             ║
+║                                                                            ║
+║              Interview Date: May 5, 2026 (20 DAYS FROM NOW)               ║
+║              Recruiter: FromJimmy                                         ║
+║              Position: Senior Python Developer (GenAI/Backend)            ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+📁 YOUR INTERVIEW PREPARATION SYSTEM IS READY!
+
+This directory contains 9 comprehensive documents (200+ KB) covering:
+- Company research (FromJimmy & PwC)
+- Python internals & fundamentals
+- FastAPI & backend architecture
+- GenAI systems (LLMs, embeddings, RAG)
+- Daily 20-day preparation schedule
+- 9+ mock interview questions with detailed answers
+- Full system design practice
+
+═══════════════════════════════════════════════════════════════════════════
+
+🚀 QUICK START (Do This NOW)
+
+1. READ THIS FIRST:
+   → /interview-prep/README.md
+   This explains the entire system in 5 minutes
+
+2. CHECK YOUR STATUS:
+   → /interview-prep/interview_progress.md
+   Current: Phase 1 - Context & Fundamentals
+
+3. TODAY'S TASKS:
+   → /interview-prep/DAILY_PREPARATION_PLAN.md
+   Follow the April 15 (today) schedule
+
+═══════════════════════════════════════════════════════════════════════════
+
+📚 DOCUMENTS OVERVIEW
+
+ESSENTIAL (Read First):
+  ✓ README.md (11 KB)
+    Master guide to the entire system
+
+  ✓ interview_progress.md (5.4 KB)
+    Track your daily progress
+
+  ✓ DAILY_PREPARATION_PLAN.md (20 KB)
+    Day-by-day schedule from Apr 15 - May 5
+
+COMPANY RESEARCH:
+  ✓ FromJimmy_PwC_context.md (24 KB)
+    Recruiter background + PwC business + real GenAI project examples
+
+TECHNICAL DEEP DIVES:
+  ✓ python_internals_deep_dive.md (24 KB)
+    GIL, bytecode, memory management, async - interview Q&A format
+
+  ✓ fastapi_and_backend_architecture.md (24 KB)
+    FastAPI, REST APIs, system architecture - with code examples
+
+  ✓ genai_systems_guide.md (24 KB)
+    LLMs, embeddings, RAG, LangChain, production systems
+
+INTERVIEW PRACTICE:
+  ✓ MOCK_INTERVIEW_QUESTIONS.md (56 KB)
+    9+ questions with Simple/Professional/Conversational answers
+
+═══════════════════════════════════════════════════════════════════════════
+
+⏰ YOUR 20-DAY PREPARATION PLAN
+
+Phase 1: Context & Fundamentals       Apr 15-17 (3 days)
+  Learn about PwC, Python internals, FastAPI basics
+
+Phase 2: Technical Deep Dives         Apr 18-22 (5 days)
+  GenAI systems, Docker, system design thinking
+
+Phase 3: System Design & Practice     Apr 23-26 (4 days)
+  Build 3 complete system designs, practice explaining
+
+Phase 4: Mock Interviews & Projects   Apr 27-30 (4 days)
+  Build 2 mini-projects, do 2 full mock interviews
+
+Phase 5: Final Review & Consolidation May 1-4 (4 days)
+  Address weak areas, PwC-specific prep, mental readiness
+
+═══════════════════════════════════════════════════════════════════════════
+
+💻 WHAT YOU'LL LEARN
+
+Python Fundamentals:
+  - Python bytecode & CPython VM
+  - Global Interpreter Lock (GIL) - why it matters
+  - Memory management & reference counting
+  - Async/await internals
+
+Backend Engineering:
+  - FastAPI architecture & request lifecycle
+  - Dependency injection
+  - REST API design best practices
+  - Scalable system architecture
+
+GenAI Systems:
+  - How LLMs work (and their limitations)
+  - Embeddings & vector spaces for similarity
+  - RAG (Retrieval Augmented Generation)
+  - LangChain framework
+  - Production GenAI system design
+
+System Design:
+  - Architecture thinking
+  - Scaling strategies
+  - Trade-off analysis
+  - Real-world examples from PwC
+
+═══════════════════════════════════════════════════════════════════════════
+
+✅ TODAY'S CHECKLIST
+
+Right now (Next 30 minutes):
+  [ ] Read README.md
+  [ ] Skim DAILY_PREPARATION_PLAN.md for Apr 15 tasks
+  [ ] Create 3 flashcards about why you're interested in PwC
+
+This afternoon (2-3 hours):
+  [ ] Read FromJimmy_PwC_context.md parts 1-3
+  [ ] Read python_internals_deep_dive.md sections 1-2
+  [ ] Take notes on GIL explanation
+
+This evening (1 hour):
+  [ ] Review your notes
+  [ ] Update interview_progress.md
+  [ ] Prepare for April 16 (tomorrow)
+
+═══════════════════════════════════════════════════════════════════════════
+
+🎯 HOW THIS SYSTEM WORKS
+
+Each document follows a consistent format:
+
+Simple Explanation  →  Easy English, non-technical audience
+       ↓
+Professional Answer  →  Technical depth for interview
+       ↓
+Conversational Answer  →  How to naturally speak it
+       ↓
+Code Example  →  Working, tested code
+       ↓
+Follow-up Questions  →  What interviewer will ask next
+       ↓
+Your Projects Connection  →  Where it appears in your work
+
+This is OPTIMIZED FOR:
+  ✓ Non-native English speakers
+  ✓ Interview preparation
+  ✓ Authentic conversation
+  ✓ Practical understanding
+  ✓ Interview success
+
+═══════════════════════════════════════════════════════════════════════════
+
+📊 YOUR RESOURCES
+
+✓ Your Resume (analyzed)
+  /Documents/abdurrehmanafzal/Resume AbdurRehmanAfzal.pdf
+
+✓ Job Description (analyzed)
+  /Documents/abdurrehmanafzal/job_description.md.md
+
+✓ Your Projects (referenced throughout)
+  - Proposal Frontend (auth, role-based, PDF)
+  - Driving License Verification (API, validation)
+  - News App (AI-assisted intelligence)
+  - Portfolio (modern tech stack)
+
+✓ This Entire System
+  /Documents/abdurrehmanafzal/interview-prep/
+  (200+ KB of preparation materials)
+
+═══════════════════════════════════════════════════════════════════════════
+
+🚀 GETTING STARTED
+
+STEP 1: Read README.md (5 minutes)
+STEP 2: Follow DAILY_PREPARATION_PLAN.md
+STEP 3: Study today's topic from technical docs
+STEP 4: Practice with MOCK_INTERVIEW_QUESTIONS.md
+STEP 5: Update interview_progress.md daily
+
+═══════════════════════════════════════════════════════════════════════════
+
+📅 TIMELINE
+
+Today (Apr 15):    Start Phase 1 - Context & Fundamentals
+Apr 22:            Complete Phase 2 - Technical Deep Dives
+Apr 26:            Complete Phase 3 - System Design
+Apr 30:            Complete Phase 4 - Mock Interviews
+May 4:             Final Review - Ready!
+May 5:             INTERVIEW DAY ✨
+
+═══════════════════════════════════════════════════════════════════════════
+
+💡 KEY SUCCESS FACTORS
+
+1. CONSISTENCY
+   - Study 4-6 hours per day
+   - Follow the daily plan
+   - Update progress daily
+
+2. ACTIVE LEARNING
+   - Answer questions out loud
+   - Record yourself
+   - Build code examples
+   - Do mock interviews
+
+3. PROJECT FOCUS
+   - Use your actual projects in answers
+   - Concrete examples are powerful
+   - Reference real decisions you made
+
+4. CONSULTING MINDSET
+   - Think: Problem → Solution → Result
+   - Business impact thinking
+   - Not just "how" but "why"
+
+5. PRACTICE MAKES PERFECT
+   - Record 2 mock interviews
+   - Build 2 mini-projects
+   - Practice explaining 20+ concepts
+   - Review and improve
+
+═══════════════════════════════════════════════════════════════════════════
+
+❓ COMMON QUESTIONS
+
+Q: How much time do I need per day?
+A: 4-6 hours. Morning: study (2-3h), Afternoon: practice (2-3h), 
+   Evening: review (1h)
+
+Q: What if I fall behind?
+A: Update the daily plan to realistic targets. Quality > Quantity.
+   Better to deeply understand 5 topics than skim 20.
+
+Q: Should I memorize answers?
+A: NO! Understand the concepts. Use the answers as guides.
+   Practice explaining in your own words.
+
+Q: How often should I do mock interviews?
+A: 1st: Apr 29. 2nd: Apr 30. Final light practice: May 3-4.
+
+Q: What if I don't understand something?
+A: Re-read the section, try the code example, explain to someone else,
+   update interview_progress.md with the gap.
+
+═══════════════════════════════════════════════════════════════════════════
+
+🎓 YOU'VE GOT 20 DAYS TO:
+
+✓ Master Python internals (GIL, async, memory)
+✓ Master FastAPI (async, dependency injection, REST)
+✓ Master GenAI systems (LLMs, RAG, embeddings)
+✓ Learn system design thinking
+✓ Understand PwC's business
+✓ Practice 9+ interview questions
+✓ Build 2 mini-projects
+✓ Do 2 full mock interviews
+✓ Answer consulting-style questions
+✓ Be ready to crush it on May 5
+
+═══════════════════════════════════════════════════════════════════════════
+
+🚀 YOU'RE READY TO START!
+
+Next action: Open README.md and start with Section 1
+
+Good luck! You've got this! 💪
+
+═══════════════════════════════════════════════════════════════════════════
